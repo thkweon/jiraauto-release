@@ -3,6 +3,12 @@
   "channel": "beta",
   "releases": [
     {
+      "version": "3.7.9-beta.3",
+      "released_at": "2026-12-09T07:06:28+09:00",
+      "title": "\uc791\uc5c5\ub85c\uadf8 \uc785\ub825\ucc3d \ub192\uc774 \ud1b5\uc77c",
+      "notes": "- \uc791\uc5c5 \uc2dc\uac04\uacfc \uc791\uc5c5 \uc2dc\uc791 \uc2dc\uac01 \uc785\ub825\ucc3d\uc758 \ub192\uc774\uc640 \ub0b4\ubd80 \uc5ec\ubc31\uc744 \ud1b5\uc77c\ud588\uc2b5\ub2c8\ub2e4."
+    },
+    {
       "version": "3.7.9-beta.2",
       "released_at": "2026-12-09T07:02:34+09:00",
       "title": "\uc791\uc5c5\ub85c\uadf8 \uc785\ub825 \ubc0f \ubc84\ud2bc \uc0ac\uc6a9\uc131 \uac1c\uc120",
