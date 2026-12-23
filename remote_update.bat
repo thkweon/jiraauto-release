@@ -130,6 +130,12 @@ if errorlevel 1 (
 )
 del "update_temp.zip"
 
+rem Best-effort cleanup of development-only files from older releases.
+if exist "backend\tests" rmdir /s /q "backend\tests"
+if exist "check-static-role.sh" del /f /q "check-static-role.sh"
+if exist "frontend\dist" rmdir /s /q "frontend\dist"
+if exist "frontend\src\utils\*.test.ts" del /f /q "frontend\src\utils\*.test.ts"
+
 if exist "backend\venv\Scripts\python.exe" (
     backend\venv\Scripts\python.exe -m pip install -r backend\requirements.txt
     if errorlevel 1 (
