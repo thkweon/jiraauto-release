@@ -3,6 +3,12 @@
   "channel": "stable",
   "releases": [
     {
+      "version": "3.8.0",
+      "released_at": "2026-12-23T12:08:18+09:00",
+      "title": "\uac1c\uc778 \ud604\ud669\ud310 \uc774\uc288 \ud074\ub9ad \uc120\ud638 \uc801\uc6a9 \ubcf4\uc644",
+      "notes": "- unavailable \uc0c1\ud0dc\ub85c \ud45c\uc2dc\ub41c \uc774\uc288 \uce74\ub4dc\uc5d0\ub3c4 \uc0ac\uc6a9\uc790\uac00 \uc124\uc815\ud55c \ud074\ub9ad \uc120\ud638\ub97c \uc801\uc6a9\ud558\ub3c4\ub85d \uc218\uc815\ud588\uc2b5\ub2c8\ub2e4."
+    },
+    {
       "version": "3.7.9",
       "released_at": "2026-12-23T10:32:26+09:00",
       "title": "\ube0c\ub77c\uc6b0\uc800 \uc124\uc815 \ub3d9\uae30\ud654 \ubc0f \ud604\ud669\ud310\u00b7\uc791\uc5c5\ub85c\uadf8\u00b7\uc0c1\uc138 \ubaa8\ub2ec \uac1c\uc120",
