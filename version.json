@@ -2,10 +2,10 @@
   "schema_version": 2,
   "channels": {
     "stable": {
-      "version": "3.8.0",
+      "version": "3.8.1",
       "download_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/stable/update.zip",
-      "sha256": "4892E3C3E0C389914034BDD3BFE24B2E9F047E5D8F883B509A832F0ADDF09ED3",
-      "release_notes": "\uac1c\uc778 \ud604\ud669\ud310 \uc774\uc288 \ud074\ub9ad \uc120\ud638 \uc801\uc6a9 \ubcf4\uc644"
+      "sha256": "40D847AEE8F84847C43097B8878E9DDB626C4A8D7E44B9E82F89F8485812CBEC",
+      "release_notes": "\uc5c5\ub370\uc774\ud2b8 \uae30\ub2a5 \uac1c\uc120"
     },
     "beta": {
       "version": "3.8.1-beta.1",
@@ -16,7 +16,8 @@
   },
   "updater_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/remote_update.bat",
   "updater_sha256": "560DC0A89933DDE12042BF175993BE7A9EEAE4ECA7E86E9215D1ED682BF13395",
-  "version": "3.8.0",
+  "version": "3.8.1",
   "download_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/stable/update.zip",
-  "sha256": "4892E3C3E0C389914034BDD3BFE24B2E9F047E5D8F883B509A832F0ADDF09ED3"
+  "sha256": "40D847AEE8F84847C43097B8878E9DDB626C4A8D7E44B9E82F89F8485812CBEC",
+  "min_required_version": "3.8.1"
 }
