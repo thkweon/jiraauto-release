@@ -10,7 +10,7 @@
     "beta": {
       "version": "3.8.2-beta.1",
       "download_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/beta/update.zip",
-      "sha256": "709B222EB9CD54B623E468E7508E7DFB22CBCDFE5C76B7D1CE03DDFB473B53B5",
+      "sha256": "47817F8492BE38A09E7851AF7AD213C7D1DE86D9257BE0F3196F10283FEA43BC",
       "release_notes": "\uc774\uc288 \uc0c1\uc138 \ubaa8\ub2ec AI \uc694\uc57d \ubc0f \ub300\ud654 \uae30\ub2a5 \ucd94\uac00"
     }
   },
