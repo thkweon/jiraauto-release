@@ -3,6 +3,12 @@
   "channel": "beta",
   "releases": [
     {
+      "version": "3.8.4-beta.2",
+      "released_at": "2026-12-31T15:32:53+09:00",
+      "title": "\ubd88\ud544\uc694 \ubc30\ud3ec \ud30c\uc77c \ucc28\ub2e8",
+      "notes": "- \ubd88\ud544\uc694\ud55c \ud30c\uc77c\uc774 \ubc30\ud3ec\ub418\uc9c0 \uc54a\ub3c4\ub85d \ud558\uc600\uc2b5\ub2c8\ub2e4."
+    },
+    {
       "version": "3.8.4-beta.1",
       "released_at": "2026-12-31T15:24:21+09:00",
       "title": "AI \uc694\uc57d \ubc0f Jira \ucf54\uba58\ud2b8 \uac1c\uc120",
