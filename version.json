@@ -2,10 +2,10 @@
   "schema_version": 2,
   "channels": {
     "stable": {
-      "version": "3.8.2",
+      "version": "3.8.3",
       "download_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/stable/update.zip",
-      "sha256": "F190ACF76B999A3536832391E360D2A5F5F2F1E2E40FE019B82DCCCF4B8F10C3",
-      "release_notes": "\uc774\uc288 \uc0c1\uc138 \ubaa8\ub2ec AI \uc694\uc57d\u00b7\ub300\ud654 \uae30\ub2a5 \ucd94\uac00 \ubc0f Qoder CLI \uc9c0\uc6d0"
+      "sha256": "C19F77CBB789897AA94BC357C53B7DED5BBA250646EFE6D686F3A99DB1750E6E",
+      "release_notes": "\ubd88\ud544\uc694 \ud328\uce58 \ud30c\uc77c \uc81c\uac70"
     },
     "beta": {
       "version": "3.8.2-beta.2",
@@ -16,7 +16,8 @@
   },
   "updater_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/remote_update.bat",
   "updater_sha256": "560DC0A89933DDE12042BF175993BE7A9EEAE4ECA7E86E9215D1ED682BF13395",
-  "version": "3.8.2",
+  "version": "3.8.3",
   "download_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/stable/update.zip",
-  "sha256": "F190ACF76B999A3536832391E360D2A5F5F2F1E2E40FE019B82DCCCF4B8F10C3"
+  "sha256": "C19F77CBB789897AA94BC357C53B7DED5BBA250646EFE6D686F3A99DB1750E6E",
+  "min_required_version": "3.8.3"
 }

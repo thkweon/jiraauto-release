@@ -3,6 +3,12 @@
   "channel": "stable",
   "releases": [
     {
+      "version": "3.8.3",
+      "released_at": "2026-12-31T10:20:43+09:00",
+      "title": "\ubd88\ud544\uc694 \ud328\uce58 \ud30c\uc77c \uc81c\uac70",
+      "notes": "- \ubd88\ud544\uc694\ud55c \ud328\uce58 \ud30c\uc77c\uc744 \uc81c\uac70\ud558\uc5ec \ubc84\uc804\uc744 \ubc30\uce58\ud588\uc2b5\ub2c8\ub2e4."
+    },
+    {
       "version": "3.8.2",
       "released_at": "2026-12-31T10:18:46+09:00",
       "title": "\uc774\uc288 \uc0c1\uc138 \ubaa8\ub2ec AI \uc694\uc57d\u00b7\ub300\ud654 \uae30\ub2a5 \ucd94\uac00 \ubc0f Qoder CLI \uc9c0\uc6d0",
