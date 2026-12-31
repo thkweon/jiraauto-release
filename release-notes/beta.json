@@ -3,6 +3,12 @@
   "channel": "beta",
   "releases": [
     {
+      "version": "3.8.4-beta.3",
+      "released_at": "2026-12-31T15:47:37+09:00",
+      "title": "AI \uc694\uc57d \ucf54\uba58\ud2b8\uc758 Jira \uba58\uc158 \uc9c0\uc6d0",
+      "notes": "- \uc694\uc57d \ucf54\uba58\ud2b8 \ucd08\uc548\uc5d0\uc11c \uc774\uc288\uc758 \ubcf4\uace0\uc790\u00b7\ub2f4\ub2f9\uc790 \ub4f1 Jira \uc0ac\uc6a9\uc790 \uc815\ubcf4\ub97c \ud655\uc778\ud574 \uba58\uc158\ud558\ub3c4\ub85d \uac1c\uc120\n- Jira Server\uc640 Jira Cloud \uac01\uac01\uc758 \uba58\uc158 \ud615\uc2dd\uc5d0 \ub9de\ucdb0 \ubcc0\ud658\n- Jira \uc0ac\uc6a9\uc790 ID\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\ub294 \uacbd\uc6b0 \uc784\uc758 \uba58\uc158\uc744 \ub9cc\ub4e4\uc9c0 \uc54a\ub3c4\ub85d \uc81c\ud55c"
+    },
+    {
       "version": "3.8.4-beta.2",
       "released_at": "2026-12-31T15:32:53+09:00",
       "title": "\ubd88\ud544\uc694 \ubc30\ud3ec \ud30c\uc77c \ucc28\ub2e8",

@@ -8,10 +8,10 @@
       "release_notes": "\ubd88\ud544\uc694 \ud328\uce58 \ud30c\uc77c \uc81c\uac70"
     },
     "beta": {
-      "version": "3.8.4-beta.2",
+      "version": "3.8.4-beta.3",
       "download_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/beta/update.zip",
-      "sha256": "2850D2F23D98238B1213BC4ECE462E518C34E77214226038039E8EC58DA576BB",
-      "release_notes": "\ubd88\ud544\uc694 \ubc30\ud3ec \ud30c\uc77c \ucc28\ub2e8"
+      "sha256": "9EEB217EFD7720ED6EA5901AE70D0C988F834BBE4C75781B922381CAAE816ADC",
+      "release_notes": "AI \uc694\uc57d \ucf54\uba58\ud2b8\uc758 Jira \uba58\uc158 \uc9c0\uc6d0"
     }
   },
   "updater_url": "https://raw.githubusercontent.com/thkweon/jiraauto-release/main/remote_update.bat",
